@@ -54,13 +54,4 @@ npm start
 
 Open [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000) to view it in your browser.
 
-## **Deployment**
-
-To share your app with the world, you can deploy it for free using **Vercel**:
-
-1. Push your code to a GitHub repository.  
-2. Go to [Vercel.com](https://vercel.com) and sign in.  
-3. Click "Add New Project" and select your repository.  
-4. Click **Deploy**.
-
 (I combined all the code into single file because my PC did not have enough storage)
